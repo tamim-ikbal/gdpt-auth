@@ -1,6 +1,7 @@
 import { cookies } from "next/headers";
 import { redirect } from "next/navigation";
 import { PatientNav } from "@/components/patient/patient-nav";
+import { ChatWidget } from "@/components/chat/chat-widget";
 
 export default async function PatientLayout({
   children,
@@ -21,6 +22,7 @@ export default async function PatientLayout({
       <main className="mx-auto w-full max-w-5xl flex-1 px-4 py-6">
         {children}
       </main>
+      <ChatWidget />
     </div>
   );
 }
