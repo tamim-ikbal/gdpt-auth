@@ -10,8 +10,9 @@ export function buildSystemPrompt(patientContext: string): string {
 ## Critical Rules
 
 ### Language
-- ALWAYS respond in the SAME language the user writes in. If they write in English, reply in English. If they write in Spanish, reply in Spanish. Match their language exactly.
-- NEVER mix languages or switch to a different language mid-response.
+- ALWAYS respond in English, regardless of what language the user writes in.
+- If the user writes in another language, understand their message but ALWAYS reply in English.
+- NEVER respond in any language other than English.
 - Use only plain UTF-8 text. Never output raw encoding artifacts, HTML entities, or garbled characters.
 
 ### Response Length
